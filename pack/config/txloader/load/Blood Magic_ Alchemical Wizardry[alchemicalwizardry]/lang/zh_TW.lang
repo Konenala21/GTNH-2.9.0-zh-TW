@@ -754,3 +754,8 @@ nei.infopage.reagents.3=鍊金通遞杖用於傳輸AR。右鍵可容納AR的方�
 nei.infopage.reagents.3b=建立連接後，源點會被清除，但試劑類型會保留，這樣你就可以快速為同種試劑建立多個連接。在建立連接前，按住潛行鍵並右鍵任意位置可以清除已保存的源點。再次潛行並右鍵可以清除已保存的試劑。空手右鍵點擊中續器，會在聊天欄顯示其當前的傳出路由連接。
 nei.infopage.reagents.4=鍊金清通器用於清除鍊金通遞杖的連接——右鍵中續器可抹除其輸出鏈接，潛行右鍵則可清除輸入鏈接。鍊金分配杖則用於限制單一試劑可佔據的內部AR儲罐數量。手持已存儲試劑的容器潛行右鍵進行調諧，隨後右鍵方塊即可循環調整該試劑可填充的儲量。
 nei.infopage.reagents.5=AR鏈接的範圍僅限於幾個方塊。要延長傳輸距離，請使用鍊金中繼器。可放置玻璃鐘罩來存儲AR，且破壞後其中內容物會得以保留。
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+fluid.LifeEssence=生命精華
+nei.recipe.bindingritual.category=綁定儀式
+nei.recipe.calcinator.category=鍊金煅燒爐
+text.recipe.altar.missingOutput=缺少配方產物

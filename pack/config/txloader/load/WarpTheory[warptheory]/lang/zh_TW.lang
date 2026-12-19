@@ -144,3 +144,12 @@ chat.warptheory.witherpotion=你感覺非常糟糕...
 
 # << Research stuff >>
 tc.research_category.WT_Category=神秘扭曲學
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+chat.warptheory.warpcounts=（%s永久扭曲，%s普通扭曲，%s臨時扭曲）
+commands.warptheory.additional=附加命令：print purge
+commands.warptheory.events=語法無效，可用事件為：%s
+commands.warptheory.noeffects=沒有激活的扭曲效果！
+commands.warptheory.notfound=無法找到扭曲事件：%s
+commands.warptheory.purged=已清除%s！
+commands.warptheory.triggered=已觸發扭曲事件：%s
+commands.warptheory.usage=/warptheory <event> [player]

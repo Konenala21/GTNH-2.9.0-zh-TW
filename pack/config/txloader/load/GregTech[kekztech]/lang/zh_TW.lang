@@ -185,7 +185,7 @@ kekztech.multiblock.TankTFFT.machine_type=流體儲罐
 kekztech.multiblock.TankTFFT.multi_io_hatch=TFFT多重輸入/輸出倉
 kekztech.multiblock.TankTFFT.any_casing_glass_adjacent=任意與存儲庫方塊相鄰的機械方塊或玻璃
 kekztech.multiblock.TankTFFT.field_storage_block=存儲庫方塊
-kekztech.multiblock.TankTFFT.footer1=不允許留空，但允許混合不同等級的存儲庫方塊
+kekztech.multiblock.TankTFFT.footer1=不允許留空
 kekztech.multiblock.TankTFFT.footer2=在多重輸入/輸出倉上放置流體存儲總線，可以直接和所有流體交互
 
 # Multiblocks

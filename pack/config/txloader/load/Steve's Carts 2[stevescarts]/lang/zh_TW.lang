@@ -751,7 +751,7 @@ arcade.SC2:buttonEditLevel=編輯等級
 arcade.SC2:buttonRefreshList=刷新列表
 arcade.SC2:buttonSave=保存
 arcade.SC2:buttonSaveAs=另存為...
-arcade.SC2:buttonCancel=Cancel
+arcade.SC2:buttonCancel=取消
 #This one is slightly ugly, will probably be re-named later
 stories.beginning.SC2:mapEditor=地圖編輯
 

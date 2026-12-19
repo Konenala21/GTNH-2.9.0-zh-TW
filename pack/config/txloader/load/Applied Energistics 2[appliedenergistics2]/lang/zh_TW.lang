@@ -646,7 +646,7 @@ gui.tooltips.appliedenergistics2.LevelType=檢測類型
 gui.tooltips.appliedenergistics2.LevelType_Energy=能源（AE）
 gui.tooltips.appliedenergistics2.LevelType_Item_Fluid=物品 / 流體
 gui.tooltips.appliedenergistics2.InventoryTweaks=InventoryTweak(R鍵整理)
-gui.tooltips.appliedenergistics2.Mod=Mod
+gui.tooltips.appliedenergistics2.Mod=模組
 gui.tooltips.appliedenergistics2.UsedPercent=佔比
 gui.tooltips.appliedenergistics2.TerminalStyle=終端風格
 gui.tooltips.appliedenergistics2.TerminalStyle_Full=全屏
@@ -1317,3 +1317,7 @@ chat.appliedenergistics2.PatternRepeaterRouteOutputTrue=轉送樣板輸出。
 chat.appliedenergistics2.PatternRepeaterRouteOutputFalse=忽略樣板輸出。
 waila.appliedenergistics2.RouteOutputTrue=§5轉送輸出§r
 waila.appliedenergistics2.RouteOutputFalse=§5忽略輸出§r
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+chat.appliedenergistics2.CableSwapped=線纜已更換：%s → %s
+chat.appliedenergistics2.InterfaceUpgradeRemovalBlocked=在取出此容量卡之前，請先移除即將被禁用行內的樣板。
+gui.appliedenergistics2.InterfaceUpgrades=升級

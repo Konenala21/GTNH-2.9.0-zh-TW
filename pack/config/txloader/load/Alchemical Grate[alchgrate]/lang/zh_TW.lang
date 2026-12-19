@@ -2,5 +2,8 @@ container.alchgrate=鍊金格柵
 tile.alchgrate.name=鍊金格柵
 
 tc.research_name.ALCHGRATE=鍊金格柵
-tc.research_page.ALCHGRATE.1=將格柵與饕餮箱子結合，你似乎創造出了一種箱子，其內容物同時存在於容器與世界中。<BR><BR>雖然損失了部分容量，也失去了關閉格柵的能力，但你可以肯定，該設備能以一種乾淨的方式，幫助高級鍊金爐實現自動化。
+tc.research_page.ALCHGRATE.1=虛空金屬的塑形特性實在令人驚嘆。用虛空金屬框架結合格柵與饕餮箱子，你似乎創造出了一個容器，它能把內容物暴露給下方的裝置，同時又讓它們安全地隔絕於外力之外。<BR><BR>雖然損失了部分容量，也失去了關閉格柵的能力，但你確信，一旦找到適合這把鑰匙的鎖，這個裝置將對未來的奧術自動化非常有用。
 tc.research_text.ALCHGRATE=物品不再溢出
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+tc.research_page.ALCHGRATE.2=     §n已解鎖：煉獄熔爐§r<IMG>thaumcraft:textures/misc/r_infernalfurnace.png:0:0:255:255:0.0625</IMG>將此方塊放在煉獄熔爐內，可以乾淨地與其互動。由於比直接丟入物品精確得多，它只接受可熔煉的物品，並且會一次一個地將內部物品送入煉獄熔爐。<BR><BR>再也不用擔心不小心把聚焦袋丟進地獄之火了！
+tc.research_page.ALCHGRATE.3=  §n已解鎖：高級煉金熔爐§r<IMG>thaumcraft:textures/blocks/alchemyblockadv.png:0:0:255:255:0.0625</IMG>將此方塊放在高級煉金熔爐的中央，可以簡單地為其供應物品。它只接受至少能分解出一點源質的物品，而高級煉金熔爐一次只會處理一個內部物品。<BR><BR>烈焰棒和腐肉灑滿實驗室的日子結束了。

@@ -719,3 +719,5 @@ potion.de.highStep.txt=自動跳躍
 potion.de.swiftness.txt=速度
 potion.de.fireImmune.txt=抗火
 potion.de.jumpBoost.txt=跳躍提升
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+key.toggleNightVision=開關夜視

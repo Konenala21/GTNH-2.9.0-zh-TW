@@ -8,7 +8,7 @@ tile.weighted_rng_test.name=加權RNG測試方塊
 
 # Configuration
 fml.configgui.tooltip.default=[默認：%s]
-fml.configgui.tooltip.defaultNumeric=[範圍：%2$s ~ %3$s，默認：%1$s]
+fml.configgui.tooltip.defaultNumeric=[範圍：%1$s ~ %2$s，默認：%3$s]
 
 # Moved from WAWLA
 # Villager Professions
@@ -293,3 +293,25 @@ commands.title.show.title.single=向 %s 顯示了標題
 commands.title.show.subtitle.single=向 %s 顯示了字幕
 commands.title.times.single=更改了 %s 的標題顯示時間
 commands.title.icon.single=更改了 %s 的標題圖標
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+gtnhlib.chat.command.incomplete=指令不完整
+gtnhlib.chat.command.more_usages=……還有%s個
+gtnhlib.chat.comp.block.error=§c<%s>§r
+tile.light_under_stair.name=定向著色測試方塊
+tile.outline_test_checker.name=輪廓形狀測試（棋盤格）
+tile.outline_test_corner_touch.name=輪廓形狀測試（角點接觸）
+tile.outline_test_cross.name=輪廓形狀測試（十字形）
+tile.outline_test_diagonal_edge.name=輪廓形狀測試（對角接邊）
+tile.outline_test_empty.name=輪廓形狀測試（空形狀）
+tile.outline_test_flush_halves.name=輪廓形狀測試（齊平對半）
+tile.outline_test_frame.name=輪廓形狀測試（框架）
+tile.outline_test_hopper.name=輪廓形狀測試（漏斗）
+tile.outline_test_nested.name=輪廓形狀測試（嵌套）
+tile.outline_test_precision.name=輪廓形狀測試（浮點精度）
+tile.outline_test_pyramid.name=輪廓形狀測試（金字塔）
+tile.outline_test_slope.name=輪廓形狀測試（斜坡）
+tile.outline_test_slope_on_slab.name=輪廓形狀測試（臺階上的斜坡）
+tile.outline_test_sphere.name=輪廓形狀測試（球體）
+tile.outline_test_tiny.name=輪廓形狀測試（微小方盒）
+tile.outline_test_zero_plate.name=輪廓形狀測試（零厚度薄板）
+tile.rotation_test.name=面旋轉UV鎖定測試方塊

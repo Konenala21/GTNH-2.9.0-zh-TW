@@ -2256,3 +2256,30 @@ item.etfuturum.tipped_arrow.potion.confusion.name=反胃之箭
 item.etfuturum.tipped_arrow.potion.wither.name=凋零之箭
 
 # PATRIOTS IN CONTROL  😎 🇺🇸 🦅 #
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+commands.etfuturum.locate.click=點擊將 /tp 填入聊天框
+commands.etfuturum.locate.distance=（約距離%d格）
+commands.etfuturum.locate.mineshaft_mesa.disabled=惡地礦坑生成已禁用。
+commands.etfuturum.locate.mineshaft_mesa.found=惡地礦坑位於 %s
+commands.etfuturum.locate.mineshaft_mesa.notFound=在 %d 格內找不到惡地礦坑。
+commands.etfuturum.locate.mineshaft_mesa.overworldOnly=在主世界搜索惡地礦坑。
+commands.etfuturum.locate.mineshaft_mesa.searching=正在搜索惡地礦坑...
+commands.etfuturum.locate.monument.disabled=海洋神殿生成已禁用。
+commands.etfuturum.locate.monument.found=海洋神殿位於 %s
+commands.etfuturum.locate.monument.notFound=在 %d 格內找不到海洋神殿。
+commands.etfuturum.locate.monument.overworldOnly=海洋神殿不會在此維度生成。
+commands.etfuturum.locate.monument.searching=正在搜索海洋神殿...
+commands.etfuturum.locate.ruined_portal.disabled=配置中已禁用廢棄傳送門。
+commands.etfuturum.locate.ruined_portal.found=最近的廢棄傳送門：%s
+commands.etfuturum.locate.ruined_portal.notFound=在%d個方塊內未找到廢棄傳送門。
+commands.etfuturum.locate.ruined_portal.overworldOnly=廢棄傳送門只會在主世界中生成。
+commands.etfuturum.locate.ruined_portal.searching=正在搜尋最近的廢棄傳送門……
+commands.etfuturum.locate.shipwreck.disabled=沉船已在配置中禁用。
+commands.etfuturum.locate.shipwreck.found=最近的沉船：%s
+commands.etfuturum.locate.shipwreck.notFound=在%d格範圍內未找到沉船。
+commands.etfuturum.locate.shipwreck.overworldOnly=沉船只會在主世界中生成。
+commands.etfuturum.locate.shipwreck.searching=正在搜尋最近的沉船……
+commands.etfuturum.locate.tip=提示：使用%s傳送到那裡。
+commands.etfuturum.locate.usage=/locate <結構>
+tile.etfuturum.blast_furnace.tooltip=只能熔煉礦石與金屬，速度為兩倍
+tile.etfuturum.smoker.tooltip=只能烹飪食物，速度為兩倍

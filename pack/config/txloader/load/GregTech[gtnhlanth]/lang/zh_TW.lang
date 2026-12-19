@@ -235,3 +235,16 @@ item.photomask.ssoc.name=掩膜（簡單的SoC）
 item.photomask.uhpic.name=掩膜（超高功率IC）
 item.photomask.ulpic.name=掩膜（超低功率IC）
 particle.name.fmt=%s（%s）
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+beamcrafting.nei.amount_A=數量 1：%s
+beamcrafting.nei.amount_B=數量 2：%s
+beamline.nei.amount=數量：%s
+beamline.nei.energy_range=能量：%s-%s eV
+beamline.nei.energy_ratio=能量比：%s
+beamline.nei.focus=聚焦：%s
+beamline.nei.material_energy=最大材料能量：%s keV
+beamline.nei.minimum_focus=聚焦：>=%s
+beamline.nei.particle_energy=最大粒子能量：%s keV
+beamline.nei.rate=速率：%s
+particle.glueball=膠球
+particle.pion=π介子

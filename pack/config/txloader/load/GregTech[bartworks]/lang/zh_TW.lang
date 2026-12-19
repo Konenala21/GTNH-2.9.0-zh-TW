@@ -82,7 +82,7 @@ item.BWstove.name=簡易熔爐
 gt.blockmachines.creativeScanner.desc.1=立刻結束掃描。無需能量。
 
 itemGroup.BioTab=BartWorks生物工程
-filled.item.petriDish.name=培養皿
+filled.item.petriDish.name=含有%s的培養皿
 item.petriDish.name=無菌培養皿
 item.DNASampleFlask.name=DNA樣品瓶
 item.PlasmidCell.name=質粒樣品瓶
@@ -374,3 +374,7 @@ gt.blockmachines.diode.name=%1$s %2$sA 線纜二極體
 gt.blockmachines.energydistributor.name=%1$s 能量分配器
 item.CircuitParts.Imprint.tagged.name=壓印電路（%s）
 item.CircuitParts.Sliced.tagged.name=切片電路（%s）
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+filled.item.DNASampleFlask.name=DNA樣品瓶（%s）
+filled.item.PlasmidCell.name=質粒樣品瓶（%s）
+tooltip.tile.lesu.deprecated=已棄用 - 將在下次大更新中移除

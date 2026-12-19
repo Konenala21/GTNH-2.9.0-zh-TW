@@ -155,8 +155,8 @@ kubatech.infodata.eec.weapon.looting_level=武器掠奪等級：§e%s
 kubatech.infodata.eec.total_damage=總攻擊傷害：§e%s
 
 ## Extreme Industrial Greenhouse
-kubatech.infodata.eig.running_mode.setup_mode.input=運行模式：§a設置模式（輸入）§r
-kubatech.infodata.eig.running_mode.setup_mode.output=運行模式：§a設置模式（輸出）§r
+kubatech.infodata.eig.running_mode.setup_mode.input=運行模式：§e輸入§r
+kubatech.infodata.eig.running_mode.setup_mode.output=運行模式：§e輸出§r
 kubatech.infodata.eig.uses.water=每次操作消耗 %s L 水
 kubatech.infodata.eig.uses.weedex=每秒消耗 %s L 除草劑-9000
 kubatech.infodata.eig.max_slots=最大槽位數：§a%s§r
@@ -411,3 +411,5 @@ kubatech.chat.mia.secondary_mode.swarmer=次要模式已切換為：蜂群模式
 kubatech.chat.mia.not_empty=§c有蜜蜂時無法在蜂群模式與一般模式之間切換！
 item.arc_furnace_electrode.tip.overclock=超頻：%s/%s
 item.arc_furnace_electrode.tip.eu_usage=EU 消耗：%s
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+kubatech.infodata.eig.running_mode.operational=運行模式：§a運行§r

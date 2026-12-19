@@ -571,7 +571,7 @@ railcraft.gui.tank.iron=鐵質蓄水罐
 railcraft.gui.tank.steel=鋼質蓄水罐
 railcraft.gui.tank.water=集水器
 
-railcraft.gui.ticks=ticks
+railcraft.gui.ticks=刻
 
 railcraft.gui.tip.button.lock.locked=該設備被\n{owner}綁定,\n它只接受其擁有者或op的操作.
 railcraft.gui.tip.button.lock.notowner=你不是這臺設備\n的主人.它屬於{owner}.

@@ -92,3 +92,6 @@ commands.pspace.tpx=將玩家 %s 傳送到 %d: %d, %d, %d
 commands.pspace.allow-worldgen-change=玩家 %s 已解鎖維度 %d 的世界生成設置
 commands.pspace.reload-config.success=配置已重新加載並同步到所有客戶端。
 commands.pspace.reload-config.fail=重新加載配置失敗：未找到配置文件。
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+gui.personalWorld.skyType.END=末地天空
+gui.personalWorld.skyType.OUTER_SPACE=外太空天空

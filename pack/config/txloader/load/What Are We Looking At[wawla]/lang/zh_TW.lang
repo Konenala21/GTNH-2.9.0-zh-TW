@@ -165,8 +165,8 @@ option.wawla.pixelmon.showAbility=是否顯示能力?
 option.wawla.pixelmon.showHeldItem=是否顯示持有物品?
 option.wawla.pixelmon.showNature=是否顯示天性?
 option.wawla.pixelmon.showSize=是否顯示成長狀態?
-option.wawla.pixelmon.showIV=Show IV's?
-option.wawla.pixelmon.showEV=Show EV's?
+option.wawla.pixelmon.showIV=顯示 IV？
+option.wawla.pixelmon.showEV=顯示 EV？
 
 #Thaumcraft Tooltips
 tooltip.wawla.thaumcraft.aspect=要素
@@ -238,26 +238,26 @@ description.enchantment.fly_faster=縮短簡易飛行裝置兩次拍動之間的
 
 #More Swords Mod Enchantment Descriptions
 description.msm.unused=注意：此物品或方塊僅用於與其他模組相容，目前沒有任何功能，也不是此模組的正常內容。本模組不會因此新增礦石或工具。
-description.enchantment.msm.ignite=This enchantmentwill set damaged mobs on fire doing damage equal to that of the enchantment level.
-description.enchantment.msm.spark=This enchantmentwill do 3 fire damage to mobs within 2.4 blocks of the damaged mob. Both the player and the target mob will not be set on fire.
-description.enchantment.msm.feast=This enchantmentwill restore 0-3 durability when used. The amount restored is multiplied by the level of the effect.
+description.enchantment.msm.ignite=此附魔會使受傷的生物著火，造成的傷害等同於附魔等級。
+description.enchantment.msm.spark=此附魔會對受傷生物 2.4 格內的生物造成 3 點火焰傷害。玩家與目標生物都不會被點燃。
+description.enchantment.msm.feast=此附魔會在使用時恢復 0 到 3 點耐久，恢復量乘以效果等級。
 description.enchantment.msm.vitality=該附魔會使工具消耗256點耐久，並給予玩家數個增益效果，包括生命恢復、瞬間治療和生命提升。
 description.enchantment.msm.venomAspect=該附魔會使目標生物中毒。該效果會持續與中毒等級相同的秒數。注意：許多原版怪物，例如蜘蛛、殭屍和骷髏都不會中毒，該附魔對這些生物無效。
-description.enchantment.msm.absorb=This enchantmenthas a 5% chance to restore 0-2 hunger points when used.
-description.enchantment.msm.keenEdge=This enchantmentincreases the damage of the sword by 1 for each level of the effect.
-description.enchantment.msm.scorn=This enchantmentwill double the damage of the sword by 2 when used in dimensions other than the surface world.
-description.enchantment.msm.enderPulse=This enchantmentwill warp the player where they are looking when used. This effect has a range of 18 blocks per level. This enchantmentwill damage the item by 50 points every time it is used. The player will also take 1 damage in fall damage.
-description.enchantment.msm.enderAura=This enchantmenthas a 15% chance of activating when the player is hit. When activated the player will warp to a random mob within 30 blocks. This mob may not always be friendly. If no mob is found then the effect will be canceled.
-description.enchantment.msm.greed=This enchantmenthas a 7% chance to drop 1-3 extra points of exp.
-description.enchantment.msm.wisdom=This enchantmentis currently broken. My bad :/
-description.enchantment.msm.frozenAspect=This enchantmentwill slow mobs for 3 seconds per level.
-description.enchantment.msm.frostWave=This enchantmentwill slow mobs within 2.5 blocks of the target mob for 1.5 seconds.
-description.enchantment.msm.ascension=This enchantmentwill propel targeted mobs upwards into the air. Hit the mob before it hits the ground to make increase the launch aspect of the effect exponential amount.
-description.enchantment.msm.descension=This enchantmentwill cause the player to fall at a much slower rate than normal. To activate the effect press and hold shift.
-description.enchantment.msm.shadows=This enchantmentwill blind the target mob for 1.5 seconds. There is also a 12% chance that the wither effect will be applied for a second.
-description.enchantment.msm.decay=This enchantmentwill apply the wither effect to the target mob for just under 4 seconds.
+description.enchantment.msm.absorb=此附魔在使用時有 5% 機率恢復 0 到 2 點飢餓值。
+description.enchantment.msm.keenEdge=此附魔使劍的傷害每級增加 1 點。
+description.enchantment.msm.scorn=此附魔在主世界以外的維度使用時，會使劍的傷害增加 2 點，達到原本的兩倍。
+description.enchantment.msm.enderPulse=此附魔在使用時會把玩家傳送到視線所指之處，每級距離 18 格。每次使用會使物品損耗 50 點耐久，玩家也會受到 1 點摔落傷害。
+description.enchantment.msm.enderAura=此附魔在玩家被擊中時有 15% 機率觸發。觸發時玩家會傳送到 30 格內的隨機生物身邊，該生物不一定友善。若找不到生物，效果會取消。
+description.enchantment.msm.greed=此附魔有 7% 機率額外掉落 1 到 3 點經驗值。
+description.enchantment.msm.wisdom=此附魔目前已損壞。抱歉 :/
+description.enchantment.msm.frozenAspect=此附魔會使生物減速，每級持續 3 秒。
+description.enchantment.msm.frostWave=此附魔會使目標生物 2.5 格內的生物減速 1.5 秒。
+description.enchantment.msm.ascension=此附魔會把被擊中的生物向上推入空中。在它落地之前再次擊中，可使彈射效果呈指數增強。
+description.enchantment.msm.descension=此附魔使玩家下落速度遠低於正常值。按住 Shift 即可啟動效果。
+description.enchantment.msm.shadows=此附魔會使目標生物失明 1.5 秒，另有 12% 機率附加 1 秒的凋零效果。
+description.enchantment.msm.decay=此附魔會對目標生物施加略低於 4 秒的凋零效果。
 description.enchantment.msm.stealth=This enchantmentwill cause the player to become invisible when activated. Unlike the potion of invisibility this effect will not give off particles and has no time limit or duration. To toggle this on or off simply right click with the sword. It's worth noting that 武器 and armor will still be visible while this effect is enabled.
-description.enchantment.msm.extinction=This enchantmentwill kill all mobs on the map that are an instance of the target mob. This can be used on boats to kill all boats in the world and can be used to manage entities in the world. This effect will not target players.
+description.enchantment.msm.extinction=此附魔會殺死地圖上所有與目標生物同類的生物。可用於船隻，殺死世界中所有的船，也可以用來管理世界中的實體。此效果不會影響玩家。
 
 #Railcraft Enchantments
 description.enchantment.railcraft.crowbar.destruction=撬棍專用附魔. 擴大範圍.

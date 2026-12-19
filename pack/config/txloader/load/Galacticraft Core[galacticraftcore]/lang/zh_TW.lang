@@ -766,3 +766,9 @@ gc.configgui.alwaysDisplayOxygenHUD=總是顯示氧氣HUD
 gc.configgui.disableGearRender=禁用齒輪渲染
 
 gc.configgui.title=星系核心配置文件
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+item.schematic.astroMiner.name=太空採礦機NASA工作臺圖紙
+item.schematic.buggy.name=月球車NASA工作臺圖紙
+item.schematic.cargoRocket.name=貨運火箭NASA工作臺圖紙
+item.schematic.rocketT2.name=2階NASA工作臺圖紙
+item.schematic.rocketT3.name=3階NASA工作臺圖紙

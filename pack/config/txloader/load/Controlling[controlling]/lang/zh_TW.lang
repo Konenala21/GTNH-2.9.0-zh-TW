@@ -18,3 +18,5 @@ options.visualKeyboardModifier=調整器
 options.visualKeyboardMain=主鍵盤區
 options.visualKeyboardNumpad=小鍵盤區
 options.visualKeyboardAux=輔助鍵盤區
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+controls.modifiersDisabled=此按鍵綁定已禁用修飾鍵

@@ -429,3 +429,9 @@ emt.text.Quantum Wings=在探索完納米科技所有的可能性後,你決定�
 emt.rsname.Infused Quantum Armor=注魔量子胸甲
 emt.tag.Infused Quantum Armor=最後的一步...
 emt.text.Infused Quantum Armor=你已經無事可做,於是你決定做一些有用的東西.你的腦海中浮現出一個想法,在製作盔甲時可以把羽翼或者背包系在一起以保證你自己在飛行時的安全.持有羽翼或者背包時在潛行狀態下右擊可以將它們系在盔甲上.要將它們拿下來時只需要按住Shift + [卸下裝備]鍵(詳見[選項]-[控制]).
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+tile.EMT.solar.doubleair.name=風注魔二重壓縮太陽能
+tile.EMT.solar.doubleearth.name=地注魔二重壓縮太陽能
+tile.EMT.solar.earth.name=地注魔壓縮太陽能
+tile.EMT.solar.tripleair.name=風注魔三重壓縮太陽能
+tile.EMT.solar.tripleearth.name=地注魔三重壓縮太陽能

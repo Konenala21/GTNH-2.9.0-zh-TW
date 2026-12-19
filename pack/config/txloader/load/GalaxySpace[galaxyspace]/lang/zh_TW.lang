@@ -380,11 +380,11 @@ tile.tier6chest.description=6階寶箱在土衛二生成。擊殺BOSS後才能�
 tile.tier7chest.description=7階寶箱在海衛八生成。擊殺BOSS後才能打開。
 tile.tier8chest.description=8階寶箱在冥王星生成。擊殺BOSS後才能打開。
 
-item.SchematicTier4.name=NASA工作臺圖紙
-item.SchematicTier5.name=NASA工作臺圖紙
-item.SchematicTier6.name=NASA工作臺圖紙
-item.SchematicTier7.name=NASA工作臺圖紙
-item.SchematicTier8.name=NASA工作臺圖紙
+item.SchematicTier4.name=4階NASA工作臺圖紙
+item.SchematicTier5.name=5階NASA工作臺圖紙
+item.SchematicTier6.name=6階NASA工作臺圖紙
+item.SchematicTier7.name=7階NASA工作臺圖紙
+item.SchematicTier8.name=8階NASA工作臺圖紙
 
 item.Tier4Key.name=4階地牢鑰匙
 item.Tier5Key.name=5階地牢鑰匙
@@ -648,3 +648,5 @@ fluid.biofuel=生物燃料
 fluid.unknowwater=不明液體
 
 death.attack.atmosphericPressure=%1$s的肺在高壓下爆裂！
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+nei.nasaWorkbench.title=NASA工作臺

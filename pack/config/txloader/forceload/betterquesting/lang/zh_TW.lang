@@ -237,7 +237,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIA.desc=在你找到方法運水後，�
 
 # Quest: Tinker-Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.name=§a§l匠魂時間
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.desc=雖然你用木製工具殺豬宰牛確實挺有趣，但它們並不耐用，還修不了。更別提那些精英怪會對你那點傷害嗤之以鼻了。不過，你發現了一類新的工具，它們不僅可以修理，還可以升級！但為了製作它們，你必須使用更進階的製作技術。%n%n[note]如果你找不到橡木來製作部件加工臺，你可以用無序合成將你的部件加工臺轉換為橡木變種以完成此任務。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIQ.desc=雖然你用木製工具殺豬宰牛確實挺有趣，但它們並不耐用，還修不了。更別提那些精英怪會對你那點傷害嗤之以鼻了。不過，你發現了一類新的工具，它們不僅可以修理，還可以升級！但為了製作它們，你必須使用更進階的製作技術。
 
 # Quest: Making Bronze
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAIw.name=§a§l製作青銅
@@ -433,7 +433,7 @@ betterquesting.quest.McmojGJJS3m8fS6c4olJmQ.desc=終於！總算能把這些硬�
 
 # Quest: Automated Coke Oven
 betterquesting.quest.XABK1llCToa6KKcF5Z69GA.name=§a§l自動化焦爐
-betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=既然你現在能製作青銅管道，那就終於可以製作焦爐倉了！你可以用它實現焦爐的完全自動化。%n%n每個焦爐倉可以通過手持螺絲刀右擊來切換“物品輸入”“物品輸出”和“流體輸出”模式，然後你就可以用管道來把物品和流體傳輸到它們該到的地方了。%n%n用你剛剛做的青銅管道做兩個焦爐倉，然後你就可以再從這裡免費拿個。%n%n[note]焦爐倉會自動輸出。[/note]
+betterquesting.quest.XABK1llCToa6KKcF5Z69GA.desc=既然你現在能製作青銅管道，那就終於可以製作焦爐倉了！你可以用它實現焦爐的完全自動化。%n%n手持螺絲刀右擊焦爐倉，可以在“物品輸入”“物品輸出”和“流體輸出”之間切換。%n%n物品要從物品輸入倉的正面放入。若要自動收集物品，請讓物品輸出倉朝下，並在它正下方放一個漏斗。流體輸出倉會自動把雜酚油推進連接在它正面的流體管道。%n%n用你剛剛做的青銅管道做兩個焦爐倉，然後你就可以再從這裡免費拿個。%n%n[warn]切換模式前請先排空倉內的流體，切換模式會讓倉內儲存的流體消失。[/warn]
 
 # Quest: The power of prospecting!
 betterquesting.quest.bMKIeFhNQluRks9YzpqEGQ.name=§a§l勘探之力！
@@ -622,7 +622,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAACGA.desc=讓我們來做一個板模具�
 
 # Quest: How Can I Carry All These Items?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.name=§c§l這麼多東西往哪放？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.desc=在你燒煉第一塊鋼後，你就能製作一個小背包。它有36個格子，比一個小箱子多一點，後面你還能給它擴容。%n%n你最多可以在物品欄內同時放四個這種背包。%n%n你可以背上一個並將其設置為自動撿拾模式，檢查“控制”中的“打開背包”快捷鍵是否已綁定並且沒有衝突。綁定的快捷鍵僅在背包放入其GUI槽位（Shift+<打開背包快捷鍵>）後方可生效。%n§r%n當在手上拿著背包的時候，你可以通過Shift+鼠標右鍵重命名你的背包。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAACLg.desc=一旦你燒煉了第一塊鋼，你就可以製作一個小背包。它有36個格子，比一個小箱子多9格，後面你還能給它擴容。%n%n你最多可以在物品欄內同時放四個這種背包。%n%n你可以背上一個背包並將其設置為自動撿拾模式，檢查“控制”中的“打開背包”快捷鍵是否已綁定並且沒有衝突。按住潛行鍵並按下此快捷鍵以打開背部物品欄頁面並裝備你的背包，一旦背上背包，你只需要按下此快捷鍵就可以打開它。%n%n為了重命名一個背包，把它拿在手上，按住潛行鍵並右鍵。
 
 # Quest: Upgrade of the Upgrade of the...
 betterquesting.quest.AAAAAAAAAAAAAAAAAAACVA.name=§c§l升級，升級，升級……
@@ -798,7 +798,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHA.desc=鐵門可以使你的廠房或�
 
 # Quest: How to Open Your Wooden Doors?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.name=§a§l如何打開木門？
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木門能讓你的住房更安全。做一些木製壓力板和按鈕來開門吧。%n%n當收到紅石信號，門會打開；紅石信號終止，門會關閉。如果在門的任一側放上壓力板，踩上去時，門就會打開。當然，怪物踩上去也一樣。雙開門會一起打開。%n%n你需要使用橡木才能完成此任務。如果附近沒有，去自動售貨機裡買點樹苗吧。%n%n當實體在壓力板上時，壓力板會發出紅石信號。不同的壓力板有不同模式，對物品/怪物/玩家/任意實體生效。%n%n按鈕會發出持續時間約2秒的信號。%n%n拉桿會發出持續的紅石信號，直到手動關閉。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJHQ.desc=木門能讓你的住房更安全。做一些木製壓力板和按鈕來開門吧。%n%n當收到紅石信號，門會打開；紅石信號終止，門會關閉。如果在門的任一側放上壓力板，踩上去時，門就會打開。當然，怪物踩上去也一樣。雙開門會一起打開。%n%n當實體在壓力板上時，壓力板會發出紅石信號。不同的壓力板有不同模式，對物品/怪物/玩家/任意實體生效。%n%n按鈕會發出持續時間約2秒的信號。%n%n拉桿會發出持續的紅石信號，直到手動關閉。
 
 # Quest: Tame an Ocelot to Get a Friend
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJKg.name=§c§l馴服一隻豹貓做朋友
@@ -1399,7 +1399,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAALow.desc=如果你的雙層鋁板有富�
 
 # Quest: Mica Ore
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.name=§2§l雲母礦
-betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=雲母是非常稀有而又很有用的礦石。它是製造線圈（用於工業高爐）的必需品，除了白銅線圈有個替代配方以外。要是你實在找不到雲母礦脈的話，試著做出探礦儀之後去找找吧。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAALpw.desc=雲母是一種非常稀有的礦石，用於製作工業高爐的加熱線圈。白銅線圈同時有一個替代配方。%n%n如果你找不到雲母礦脈，等你有探礦儀的時候可以試著用它找一找。%n%n如果你已經解鎖了暮色森林，在Y軸20-32的位置尋找錫和錫石礦脈。留一塊錫石礦石，把它放在尋礦魔杖中以在主世界定位雲母礦脈。
 
 # Quest: Steam Regulator
 betterquesting.quest.Hbe7iUTjQM-w7QX0Mr9clw.name=§2§l蒸汽校準器
@@ -1548,7 +1548,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAC3w.desc=如果你比較走運，找到�
 
 # Quest: Fermented Biomass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.name=§6§l發酵生物質
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=使用MV發酵槽，你可以製造發酵生物質。這是製作甲烷（methane）、乙醇（ethanol）和甲醇（methanol）的基礎原料。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC4A.desc=使用MV發酵槽，可以將生物質轉化為發酵生物質。後者可加工成甲烷、乙醇、甲醇、氨及其他工業品。%n%n在HV階段，多方塊蒸餾塔會提供更高效的方式處理發酵生物質。
 
 # Quest: Extrude All the Things
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC5A.name=§6§l壓出所有東西（Extrude all the things）
@@ -3781,7 +3781,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKew.desc=許多TecTech的多方塊機器
 
 # Quest: Lasers Solve Everything
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.name=§b§l激光解決一切
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光倉是發送大電流能量的高端方式，高端到它最低都能發出256A。然後是1024A，4096A，16384A+等電流數，依此類推。激光倉實在是太強大，導致除了§o黑科技§rTecTech以外，只有少量多方塊機器支持它們：蘭波頓超級電容庫、巨型工業高爐、吸熱冰箱，以及能源站。請記住，激光真空管、激光源倉和激光靶倉都需要塗色才能正常使用。另外，激光源倉=輸出，激光靶倉=輸入。激光真空管不能分流或轉向，要使激光轉向，請使用[note]有源變壓器[/note]。到後面你可以用激光真空反射鏡來轉向激光真空管，但不能用它分流激光。%n%n[note]激光倉可以在GUI中調整其工作電流數。[/note]%n%n[warn]請注意，用非常高電流的激光倉時要小心，因為每個激光倉的每A電流都會有1 EU/s的被動損耗。例如，一個256A的激光源倉和256A的激光靶倉無論正在傳輸多少電流，它們每秒都會固定消耗256 EU。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKqg.desc=激光倉是發送大電流能量的高端方式，高端到它最低都能發出256A。然後是1024A，4096A，16384A+等電流數，依此類推。激光倉實在是太強大，導致除了§o黑科技§rTecTech以外，只有少量多方塊機器支持它們：蘭波頓超級電容庫、放熱壁爐、吸熱冰箱，以及能源站。請記住，激光真空管、激光源倉和激光靶倉都需要塗色才能正常使用。另外，激光源倉=輸出，激光靶倉=輸入。激光真空管不能分流或轉向，要使激光轉向，請使用[note]有源變壓器[/note]。到後面你可以用激光真空反射鏡來轉向激光真空管，但不能用它分流激光。%n%n[note]激光倉可以在GUI中調整其工作電流數。[/note]%n%n[warn]請注意，用非常高電流的激光倉時要小心，因為每個激光倉的每A電流都會有1 EU/s的被動損耗。例如，一個256A的激光源倉和256A的激光靶倉無論正在傳輸多少電流，它們每秒都會固定消耗256 EU。[/warn]
 
 # Quest: Enriched Naquadah Ingot
 betterquesting.quest.AAAAAAAAAAAAAAAAAAALZw.name=§b§l富集硅巖錠
@@ -3845,7 +3845,7 @@ betterquesting.quest.J9eklidSTbyHgMgImYT3-g.desc=在你獲取了一些§2海晶�
 
 # Quest: Prismarine!? What Do I Need That For?
 betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.name=§b§l海晶石？！我要這個有啥用？
-betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.desc=§5§l海晶石§r是一種古老的材料，據傳來自於深海里的建築結構。學會製造它非常重要，並且對這種基質的深入研究可能會帶來科技水平的發展。%n%n你可以通過不同的方法和物質（按順序展示在可選任務中）獲取海晶石：%n%n§31、使用植物魔法，通過§n鍊金催化劑或鍊金噴泉§r§3將§n下界石英§r§3嬗變為§n海晶石§r；%n§r%n§22、將§n紅藻生物質§r§2和§n賽特斯石英§r§2粉放入§n高壓釜；%n§r%n§c3、將§n紅藻生物質§r§c和§n海晶蜂窩§r§c放入§n高壓釜。%n§r%n使用哪個方法完全取決於你（以及你目前已經搭建的機器）。無論如何，你最好搭建一個扛造的產線，因為你將來會需要好一些海晶石。%n%n[warn]手持64個硅巖通用絕緣箔以跳過海晶石任務線。[/warn]%n%n[note]中文wiki 海晶酸線：  §1§n[url]https://gtnh.huijiwiki.com/p/90982[/url]§r[/note]
+betterquesting.quest.JhZaTiUfTH2AfBcHulTMVA.desc=§5§l海晶石§r是一種古老的材料，據傳來自於深海里的建築結構。學會製造它非常重要，並且對它性質的研究可能會帶來科技水平的發展。%n%n你可以通過兩種方法獲取海晶石：%n%n§31、使用植物魔法的鍊金催化劑或鍊金噴泉將下界石英嬗變為§l海晶石。§r%n%n§22、將紅藻生物質和賽特斯石英粉或海晶砂粒結合起來，以製作暗淡海晶石。然後在激光蝕刻機中處理它以得到海晶石。§r%n%n如果你在使用激光蝕刻機路線，並且成功養出了海晶蜂，把它們的蜂窩加到配方中可以翻倍你的海晶石產出。%n%n選擇適合你的產能的機器。不管選擇那種方法，最好設計一條抗造的海晶石產線。之後你會需要很多的。%n%n[warn]手持64片硅巖通用絕緣箔以跳過海晶石任務線。[/warn]%n%n[note]中文wiki 海晶酸線：  §1§n[url]https://gtnh.huijiwiki.com/p/90982[/url]§r[/note]
 
 # Quest: Prismatic Gas
 betterquesting.quest.Oh_EQhvBQUqHeVcUyifCXQ.name=§b§l海晶氣
@@ -4887,7 +4887,7 @@ betterquesting.quest.fTEQD_w8TTerm_ETSVcBmA.desc=星門的框架。你不會想�
 
 # Quest: Simulating a Solar System
 betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.name=§4§l§n模擬一個太陽系
-betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=幾乎和真的一樣昂貴，對吧？不用擔心，這個星門和目前的成就只是個開始。%n%n[note]我們的旅程暫時告一段落，進入了UXV時代，也就是鴻蒙之眼時代。%n%n2023年，遊戲不斷被推向新的高度。鴻蒙之眼和直到UXV級別的機器部件都已經出現。多方塊結構已經獲得了無數的便利性提升，包括1toc、批處理、溢出保護，以及眾多AE2新增內容：如樣板輸入總線、存儲輸入倉、請求器等。自動化從未如此簡單，但目標卻從未如此遙遠。硅巖燃料現在有了多個等級。能夠一直用到遊戲後期。甚至可以與（現已修復的）戴森雲競爭，但仍然不及最大化的鴻蒙之眼產生的巨大能量（12.8T EU/t！）%n%n最初，星門的配方似乎不可能實現，需要在數百個最大化的鴻蒙之眼上運行數月，這促使進行了一些後期的調整使星門的實現更現實。在調整之後，競賽再次開始，這次是在§aJohny709§r和§aGDCloud§r之間。§aJohny§r在最後階段耗盡了精力，而§aGDCloud§r被另一個默默的競爭者§aStarStack§r超越，後者於§a2023年6月26日§r首次攻克了這一挑戰。%n%n這不僅僅是第一次，還標誌著“團隊挑戰賽時代”的開始，出現了更大量的挑戰，例如§aBallers Run§r（推動該時代的發展）、§aBee Run§r（對GTNH項目及其整體管理產生了廣泛影響）和§aCell Run 2§r（當時最快的星門挑戰，用時僅用73天，推廣了許多自動化技術，如請求器下單產線）。%n%n此外，這個版本見證了第一位玩家達成“GTNH之神”，即第三次完成星門挑戰。§aGDCloud§r作為§aCell Run 2§r的一員於§a2024年6月23日§r獲得了這個稱號。此後，還有三位玩家達成了這一成就：§aRamspace§r於§a2024年9月29日§r。以及§aStaffiX§r和§aserenibyss§r在一次團隊挑戰中於§a2024年11月17日§r。%n%nP.S.：以下是和往常一樣的清單：%n-新的多方塊結構，如高強度激光蝕刻機、流體塑形機、工業高壓釜等。%n-諸神之鍛爐、黑洞壓縮機、反物質發電、T4精密組裝機。%n-DTPF維度收斂、部件裝配線的等級加速、大型真空冷凍機的亞空間冷卻模式、MK-V聚變提速亞穩態鿫。%n-無線數據倉、無線光學接口、Debug未定元解析器。%n-人造宇宙存儲元件、智能阻擋模式。[/note]
+betterquesting.quest.hNdNrT_aSKaYi_TnT7cowA.desc=幾乎和真的一樣昂貴，對吧？不用擔心，這個星門和目前的成就只是個開始。%n%n[note]我們的旅程暫時告一段落，進入了UXV時代，也就是鴻蒙之眼時代。%n%n2023年，遊戲不斷被推向新的高度。鴻蒙之眼和直到UXV級別的機器部件都已經出現。多方塊結構已經獲得了無數的便利性提升，包括1toc、批處理、溢出保護，以及眾多AE2新增內容：如樣板輸入總線、存儲輸入倉、請求器等。自動化從未如此簡單，但目標卻從未如此遙遠。硅巖燃料現在有了多個等級。能夠一直用到遊戲後期。甚至可以與（現已修復的）戴森雲競爭，但仍然不及最大化的鴻蒙之眼產生的巨大能量（12.8T EU/t！）%n%n最初，星門的配方似乎不可能實現，需要在數百個最大化的鴻蒙之眼上運行數月，這促使進行了一些後期的調整使星門的實現更現實。在調整之後，競賽再次開始，這次是在§aJohny709§r和§aGDCloud§r之間。§aJohny§r在最後階段耗盡了精力，而§aGDCloud§r被另一個默默的競爭者§aStarStack§r超越，後者於§a2023年6月26日§r首次攻克了這一挑戰。%n%n這不僅僅是第一次，還標誌著“團隊挑戰賽時代”的開始，出現了更大量的挑戰，例如§aBallers Run§r（推動該時代的發展）、§aBee Run§r（對GTNH項目及其整體管理產生了廣泛影響）和§aCell Run 2§r（當時最快的星門挑戰，用時僅用73天，推廣了許多自動化技術，如請求器下單產線）。%n%n此外，這個版本見證了第一位玩家達成“GTNH之神”，即第三次完成星門挑戰。§aGDCloud§r作為§aCell Run 2§r的一員於§a2024年6月23日§r獲得了這個稱號。此後，還有三位玩家達成了這一成就：§aRamspace§r於§a2024年9月29日§r。以及§aStaffiX§r和§aserenibyss§r在一次團隊挑戰中於§a2024年11月17日§r。%n%nP.S.：以下是和往常一樣的列表：%n-新的多方塊結構，如高強度激光蝕刻機、大規模固化器、工業高壓釜等。%n-諸神之鍛爐、黑洞壓縮機、反物質發電、T4精密組裝機。%n-DTPF維度收斂、部件裝配線的等級加速、大型真空冷凍機的亞空間冷卻模式、MK-V聚變提速亞穩態鿫。%n-無線數據倉、無線光學接口、Debug未定元解析器。%n-人造宇宙存儲元件、智能阻擋模式。[/note]
 
 # Quest: T3 Exo-Foundry
 betterquesting.quest.iLn_-6-LSk-wEOfi9muW3w.name=§4§l§nT3 異星鑄造塔
@@ -5197,7 +5197,7 @@ betterquesting.quest.A21peFIQTEKAgY7eH4tjLw.desc=便宜的橡膠樹原木和黏�
 
 # Quest: Speed Up Your Plant Growth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.name=加快你的植物生長進度
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=肥料是農業生產中需要生產和消耗的基本資源之一。它有兩種重要特性：%n%n其一，通過增加營養評分加速作物生長。%n%n其二， 防止作物培育過程中的屬性值損失。這一點只是簡單的防止屬性減少；它不會增加屬性提升的概率。%n%n有四種不同物品可用於給作物施肥，每種物品提供的肥料點數不同：%n%n- CropsNH肥料：100點%n- 林業堆肥：50點%n- 林業肥料：25點%n- 骨粉：5點%n%n[note]雖然骨粉看起來很弱，但是在你能使用化學反應釜之前，它防止屬性損失的能力仍然很關鍵。[/note]%n%n作物管理器和工業農場也能接受液體肥料。目前有以下兩種：%n%n- 肥料：1點/L%n- 富集肥料：10點/L
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC0g.desc=肥料是農業生產中需要生產和消耗的基本資源之一。它有兩種重要特性：%n%n其一，通過增加營養評分加速作物生長。%n%n其二，作物管理器使用肥料，可以防止作物繁殖過程中的屬性波動，甚至能防止育種的屬性損失。%n%n有四種不同物品可用於給作物施肥，每種物品提供的肥料點數不同：%n%n- CropsNH肥料：100點%n- 林業堆肥：50點%n- 林業肥料：25點%n- 骨粉：5點，最多隻能存儲30點%n%n作物管理器和工業農場也能接受液體肥料。目前有以下兩種：%n%n- 肥料：1點/L%n- 富集肥料：10點/L%n%n[note]手動操作時，每個作物架最多隻能施加100點肥料，但作物管理器最多可施加到200點。[/note]
 
 # Quest: Becoming a Florist
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1Q.name=成為種花人吧
@@ -5397,7 +5397,7 @@ betterquesting.quest.If475S_dQ5y_f8KcSRHeXQ.desc=它並不能產出賽特斯石�
 
 # Quest: A Summary of Crossbreeding
 betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.name=雜交綜論
-betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=當作物繁殖時，所得的屬性值是親本屬性值的平均值加上一個在-2到4之間的隨機值。%n%n從本質上講，屬性的變化是固定的（-2 -> +4）。如果所有親本都有肥料，則在任何情況下都不會損失屬性（0 -> 4）。%n%n確定性育種與蜜蜂的雜交方式相似，都需要將正確的物種組合在一起。在某些情況下，需要的親本會多於兩個。%n%n[note]高級作物（§5MV§r及以上材料）需要使用育種機。[/note]%n%n大多數作物還擁有雜交池。雜交池就像是一組與每株作物相關聯的標籤。在育種過程中，如果親本無法產生確定性突變，但部分親本共享一個或多個雜交池，則可能會發生隨機突變。由此產生的後代將始終是帶有其中一個共享雜交池池標籤的物種。%n%n[note]一旦你獲得了第一個31/31/31的種子，利用這些隨機池突變來收集多種不同類型的作物會很有幫助。[/note]
+betterquesting.quest.Ik4r-iNLSEK_uq5FXqspQA.desc=進行任何作物育種時，你都必須牢記以下兩點：%n%n- [note]親本的成熟度必須至少達到80%%§r[/note]才能參與雜交，無論其是否還能繼續生長。%n- [note]只有滿足子代的生長條件，它才會生成。[/note]%n%n育種時，子代的屬性值以§o實際參與育種的§r親本屬性值的平均值（向下取整）為基礎，再加上一個可正可負的隨機修正值。%n%n這一隨機修正值的取值範圍取決於兩個因素：參與育種的親本數量，以及所有參與育種的親本中存儲的最低肥料量。%n%n- 在遊戲前期，使用多個親本育種是嘗試提升作物屬性的唯一途徑，但效率很低。%n- 施肥可以擴大多親本育種時的屬性變化範圍，並使單親本繁殖時的屬性更加穩定。%n- 使用作物管理器施肥，可以快速提升作物的屬性。%n%n多親本育種：%n- 肥料量為0～49：-1 ～ +1（-1和+1出現的概率較高）%n- 肥料量為50～100：-2 ～ +2%n- 肥料量為101及以上：0 ～ +4（每項屬性有約43%%的概率為0）%n%n單親本繁殖：%n- 肥料量為0～49：-1 ～ 0（0出現的概率較高）%n- 肥料量為50～100：屬性不發生隨機變化%n- 肥料量為101及以上：0 ～ +4（每項屬性有約43%%的概率為0）%n%n育種時，子代有50%%的概率與其中一個親本屬於同一物種。此時，僅使用與子代物種相同的所有親本計算屬性平均值，並向下取整。%n%n獲得新物種有兩種方式：隨機突變和確定性突變。%n%n大多數作物都擁有一個或多個突變池。突變池可以理解為與各作物相關聯的一組標籤。育種時，如果部分親本共享一個或多個突變池，就有可能發生隨機突變。由此產生的子代必定屬於這些共享突變池中的某個物種。%n%n[note]一旦你獲得了第一顆31/31/31的種子，就可以利用這些隨機突變來收集各種不同的作物。[/note]%n%n確定性育種與蜜蜂雜交類似，需要將特定的物種組合在一起。某些情況下需要兩個以上的親本，且所有親本都必須與雜交架相鄰。在遊戲前期，你通常可以通過調整雜交架所在位置的土壤、底土和環境條件，控制隨機突變的結果，從而實現類似確定性育種的效果。即便你能將突變池範圍縮小到只剩你想要的作物，這種方法通常也比確定性育種慢得多，而且還可能需要頻繁照看。%n%n[note]確定性突變的優先級始終高於隨機突變。§r[/note]%n%n[note]高級作物（§5MV§r及以上材料）需要使用育種機。[/note]%n%n
 
 # Quest: Thauminite Berries
 betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.name=秘晶漿果
@@ -5537,7 +5537,7 @@ betterquesting.quest.Z4d2MWOOTyuBxdWVoaOMkQ.desc=鎢的優秀來源。%n%n鎢葉
 
 # Quest: Simple Propagation
 betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.name=輕鬆繁殖
-betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=繁殖你的植物簡單到只需在一棵成熟植物邊上放上一個雙作物架然後等待。%n%n只要沒有其他植物與雙作物架相鄰，你的植物應當只會簡單地生長上去。%n%n[note]和雜交一樣，繁殖也會照常給新後代帶來屬性波動。這在提升作物屬性時尤其有用。[/note]
+betterquesting.quest.Z_aW8Q3aSq2pU9hVhFX2qw.desc=繁殖你的植物很簡單，只需將雙作物架放置在成熟植物旁邊，然後等待即可。%n%n只要這根雙作物架周圍沒有其他作物，你的作物便會自然長到它上面。%n%n若想完全複製親本的屬性，請確保親本存儲有50～100點肥料。若低於50點，子代的屬性便可能會下降。%n%n在LV階段之前，若想提升作物的屬性，就需要使用兩個或更多親本進行育種。手動施肥的上限為100點。一旦你擁有了LV作物管理器，就可以用它把親本的肥料提升至101點及以上。達到這一水平後，哪怕只有一個親本，也能培育出屬性更優的子代。%n%n[note]就像任意其他類型的繁殖一樣，你的作物需要達到至少80%%成熟度才能自行繁殖。[/note]
 
 # Quest: Flower Power!
 betterquesting.quest._D2Fw1VcSoqeHHMb8aK5DA.name=花的力量！
@@ -5665,7 +5665,7 @@ betterquesting.quest.mmNIDjClTYyKnhgdVsLiJg.desc=水果是均衡飲食中的重�
 
 # Quest: Last Universal Common Seed
 betterquesting.quest.mpKVpvTlRUaQIX1f6bo87Q.name=最後共同祖先種子
-betterquesting.quest.mpKVpvTlRUaQIX1f6bo87Q.desc=在進一步深入CropsNH之前，我還需要你去做一件事。§6為了避免未來的麻煩，去獲得一顆滿屬性的31/31/31種子。§r%n%n這一開始看起來可能令人生畏，但只要付出足夠的血、汗和骨粉（見肥料任務），你能做到的。我相信你！%n%n§4確保選擇一個通過雜交池和確定性雜交聯繫到起到你想要的作物的物種。§r如果你不知道選什麼，我推薦馬鈴薯或仙人掌作物，它們分別能讓你接觸“根鬚”和“危險”雜交池。%n%n雖然有理由讓某些種子保持低屬性（減少在機器中的富集肥料消耗），直接使用滿屬性作物節省下來的時間成本比起使用低屬性作物來說就是高到無法忽視。%n%n§o此任務接受任何滿屬性的CropsNH種子。
+betterquesting.quest.mpKVpvTlRUaQIX1f6bo87Q.desc=在進一步深入CropsNH之前，我還需要你去做一件事。§6為了避免日後的麻煩，去獲得一顆滿屬性的31/31/31種子。§r%n%n這一開始看起來可能令人生畏，但只要付出足夠的血汗、肥料，再加上一臺可靠的作物管理器，你一定能做到。我相信你！%n%n§4務必選擇一個能夠通過突變池或確定性突變獲得其他目標作物的物種。§r如果你不知道該選什麼，我推薦Natura的任意一種漿果（樹莓、藍莓、黑莓或桑葚）、仙人掌或棕色蘑菇。%n%n- 這幾種漿果的生長週期都比較短，能夠較快地成熟，而且都屬於“食物”突變池，可以藉此接觸到許多其他實用的突變池。%n- 仙人掌屬於“危險”突變池，可以幫助你開始培育礦莓。%n- 棕色蘑菇只能在黑暗環境中生長（光照等級不高於9），但它屬於“棕色”和“蘑菇”突變池，可以藉此培育皮革葉和肥料草。%n%n雖然讓某些種子保持低屬性也有其好處（降低機器中富集肥料的消耗），但與低屬性作物相比，使用滿屬性作物節省的時間實在太多，不容忽視。%n%n§o此任務接受任何屬性全滿的CropsNH種子。
 
 # Quest: Multiblock Farming
 betterquesting.quest.nkcwXV0yRH-6xPEEeBWcDA.name=多方塊種植
@@ -7254,23 +7254,23 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=該設施將為你處理稍後�
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升級：EV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=下一階硼玻璃需要鈦。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓巨型工業高爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.desc=下一階硼玻璃需要鈦。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓放熱壁爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
 
 # Quest: IV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.name=§9§lIV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=下一階硼玻璃需要鎢鋼。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓巨型工業高爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。%n%n[note]PS：如果你只需要用它製造機器的話，可以看看釷釔玻璃方塊。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_Q.desc=下一階硼玻璃需要鎢鋼。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓放熱壁爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。%n%n[note]PS：如果你只需要用它製造機器的話，可以看看釷釔玻璃方塊。[/note]
 
 # Quest: LuV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.name=§d§lLuV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=下一階硼玻璃需要鍍銠鈀。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓巨型工業高爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_g.desc=下一階硼玻璃需要鍍銠鈀。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓放熱壁爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
 
 # Quest: ZPM Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.name=§b§lZPM玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=下一階硼玻璃需要銥。 更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓巨型工業高爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_w.desc=下一階硼玻璃需要銥。 更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓放熱壁爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
 
 # Quest: UV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.name=§2§l§nUV玻璃
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=下一階硼玻璃需要鋨。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓巨型工業高爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAA.desc=下一階硼玻璃需要鋨。更高階的玻璃可以讓細菌培養缸支持更高階的配方，讓放熱壁爐支持高階能源倉，也能使蘭波頓超級電容庫支持更高階的電容。或僅用於製造機器。
 
 # Quest: Bacterial Vat
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKAQ.name=§6§l細菌培養缸
@@ -7378,7 +7378,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAMSA.desc=研磨處理線是另一種可�
 
 # Quest: Infinity Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.name=§6§l升級無盡線圈
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc=以宇宙自身的偉力熔煉。%n%n這種不可思議的材料在此前似乎根本無法加工成線圈方塊。其特性極為理想，即便在極端溫度下也非常穩定，可也正是這一點，導致它無法被卷繞成線圈。%n%n不過，當你開始考慮引入更“智能”的東西時，情況便發生了改變。通過集成一個溼件主機或更高級的UHV電路板，無盡線圈終於問世，由你耗費數月創造出的電路板上那永不倦怠的智慧之眼所掌控。從此，這些眼睛將守護你的多方塊機器。%n%n提供11701K的基礎爐溫。你可以用它來升級工業高爐，不過到了這個階段，它更可能是用在巨型工業高爐或超維度等離子鍛爐上。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkQ.desc=以宇宙自身的偉力熔煉。%n%n這種不可思議的材料在此前似乎根本無法加工成線圈方塊。其特性極為理想，即便在極端溫度下也非常穩定，可也正是這一點，導致它無法被卷繞成線圈。%n%n不過，當你開始考慮引入更“智能”的東西時，情況便發生了改變。通過集成一個溼件主機或更高級的UHV電路板，無盡線圈終於問世，由你耗費數月創造出的電路板上那永不倦怠的智慧之眼所掌控。從此，這些眼睛將守護你的多方塊機器。%n%n提供11701K的基礎爐溫。你可以用它來升級工業高爐，不過到了這個階段，它更可能是用在放熱壁爐或超維度等離子鍛爐上。
 
 # Quest: Eternal Coil Upgrade
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAMkw.name=§9§l§n§6§l升級永恆線圈
@@ -9970,8 +9970,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.name=基礎能量顯示
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5A.desc=在這一部分，我們將學習如何使用適配器。將它放在你工業高爐連著的電池箱旁邊，並用線纜將它連接到計算機。%n現在讓我們在計算機上鍵入“lua”以打開LUA環境，在LUA環境中可以直接進行測試，不需要擔心反覆保存調試程序的麻煩。%n%n鍵入“component.list()”，會顯示一個包含組件中所有.list的表。我們正在尋找的是gt_batterybuffer。%n如果附近有太多東西，可能無法顯示完全，而搜索整個組件列表的方式對於初學者來說太高級了。%n%n現在為它分配一個變量，例如“a = component.gt_batterybuffer”。現在我們可以調用“a”來查看batteryBuffer有哪些方法。%n我們在這個例子中將使用的是“getBatteryCharge”方法。因此輸入“a.getBatteryCharge(1)”，就會從組件gt_batterybuffer存儲空間的第一格調用方法getBatteryCharge。%n%n因此，如果我們使用的是2x2電池箱，就可以鍵入“for i=1, 4 do print(a.getBatteryCharge(i)) end”%n現在你就能看到所有電池的EU值了。那我們可以做些什麼呢？%n%n試著定義變量“batteryCharge = 0”，然後執行“for i = 1,4 for batteryCharge = batteryCharge + a.getBatteryCharge(i) end”%n%n現在鍵入“print(batteryCharge)”就會顯示總電量。%n%n這兒有一個使用它的程序示例。把它放入磁盤驅動器，然後鍵入“install”，然後按照提示將其安裝到C:中。然後編輯、測試，確定它是如何工作的。%n%n我想這就足夠了。恭喜！多多實驗學習，不要忘記儘可能多地查查谷歌（或是別的搜索引擎）！%n這個任務線將來會再次更新，但我想目前為止這是一個很好的結束點。
 
 # Quest: Online Shopping - Tier 1
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在線購物-第一階
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=嘿，用比特幣！
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.name=在線購物？
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5Q.desc=我要拿這些比特幣來幹嘛？？%n%n完成此任務即可在售貨機中解鎖 OpenComputers 的交易。%n%n把比特幣放進機器的輸入槽即可購買零件；如果用完了，也可以用 32 個狗狗幣換 1 個比特幣。
 
 # Quest: Purchase Network Card
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAG5g.name=購買網卡
@@ -11106,7 +11106,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAD4w.desc=離心絲滑蜂膠，有60％�
 
 # Quest: Apiarist's Cloth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.name=養蜂員套裝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=如果你已經收集了24塊絲綢，那麼你可以製作一套完整的養蜂員套裝來保護你自己免遭蜜蜂的蜇傷或是別的什麼負面效果。 你還可以用這套裝備來給玄鋼裝備升級來讓它們也具有同樣的效果。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAD5A.desc=如果你已經收集了24塊絲綢，那麼你可以製作一套完整的養蜂員套裝來保護你自己免遭蜜蜂的蜇傷或是別的什麼負面效果。 %n%n你還可以用這套裝備來給你的模塊化裝備或玄鋼裝備升級來讓它們也具有同樣的效果。
 
 # Quest: A Chest for Bees
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEVw.name=養蜂員箱子
@@ -12080,7 +12080,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLQ.desc=隨著你在末地探索的旅�
 
 # Quest: Welcome to the End!
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.name=歡迎來到末地！
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=歡迎來到末地！更重要的是：極限末地生存（HEE）。%n%n如果你已經與末影龍打過一架了，你就會知道這種戰鬥非常具有挑戰性，遠超原版末影龍。即便大部分主島被摧毀了，不用擔心，還有許多末地小島等待你的探索，可從中獲取礦石或末地石。%n%n首先，你需要收集一些末影粉末-極限末地生存的關鍵催化劑。  強烈建議你使用任何方式飛行。%n%n提示：按下默認快捷鍵P（要是你改過的話就自己查查吧）以獲取HEE相關信息列表。大致看了之後，你意識到自己需要知識點才能解鎖更多頁面。查看方塊或物品或特定的東西都可以為你提供知識點。消耗知識筆記也可以提供知識點。這裡給你一些幫你入門。祝你好運！%n%n你也可以尋找冒險家日記，從中一樣可以獲取知識。%n%n[note]PS：按住Shift，手持原版劍左鍵龍蛋，可使其掉落。[/note]%n%n[warn]末地會下一種看不見的雨，所以記得把你的礦機蓋好。[/warn]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLg.desc=歡迎來到末地！更重要的是：極限末地生存（HEE）。%n%n如果你已經與末影龍打過一架了，你就會知道這種戰鬥非常具有挑戰性，遠超原版末影龍。即便大部分主島被摧毀了，不用擔心，還有許多末地小島等待你的探索，可從中獲取礦石或末地石。%n%n首先，你需要收集一些末影粉末-極限末地生存的關鍵催化劑。  強烈建議你使用任何方式飛行。%n%n提示：按下默認快捷鍵P（要是你改過的話就自己查查吧）以獲取HEE相關信息列表。大致看了之後，你意識到自己需要知識點才能解鎖更多頁面。查看方塊或物品或特定的東西都可以為你提供知識點。消耗知識筆記也可以提供知識點。這裡給你一些幫你入門。祝你好運！%n%n你也可以尋找冒險家日記，從中一樣可以獲取知識。%n%n[note]PS：按住Shift，手持原版劍左鍵龍蛋，可使其掉落。[/note]
 
 # Quest: Dragon Essence Altar
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJLw.name=龍之精華祭壇
@@ -14559,7 +14559,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABwg.desc=現在你還無法制造原版�
 
 # Quest: Better Than Barrels
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.name=§a§l比儲物桶更好
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=儲物桶只能儲存一種物品，抽屜則最多能存4種，每一種能疊16組。%n%n不過，它們也確實有一些缺點。抽屜沒法面朝上或朝下放置，也只能從正面手動存取物品。不過，自動化倒可以用任意一面。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAC1w.desc=儲物桶只能存儲一種物品，抽屜則最多能存4種，每一種能疊16組。%n%n不過，它們也確實有一個缺點：你只能從正面手動存取物品。不過，自動化倒可以用任意一面。
 
 # Quest: Framing Drawers
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAC2Q.name=§a§l抽屜成型
@@ -14847,7 +14847,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYA.desc=如果你想讓多A電流通過
 
 # Quest: E_TOO_MANY_KEYS
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.name=§9§l錯誤：鍵位過多
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=錯誤：鍵位過多，連104鍵的鍵盤都裝不下了。%n%n整合包中有大量的快捷鍵。為了防止衝突，大部分快捷鍵默認未綁定。只有遊戲初期必備的快捷鍵才會預先綁定好。需要注意的是，NEI的按鍵綁定要在NEI的菜單裡設置，不在按鍵控制菜單裡。%n%n下面列出了一些快捷鍵的用處：%n%nBetterQuesting%nGRAVE（“~”）鍵 - 打開任務書%n%nDraconic Evolution%nV - 將手持物品貼到準星所指方塊上%n%nJourneymap%nB - 創建導航點%nCtrl+B - 打開導航點管理界面%nJ - 打開全屏地圖%n= - 放大（對小地圖同樣有效）%n- - 縮小%n%nShare Where I am%nINSERT - 在準星所指處生成一束臨時光束，你和其他玩家都可以看到%nSHIFT + INSERT - 在§o本人§r處生成一束臨時光束，你和其他玩家都可以看到%nCTRL + INSERT - 向其他玩家共享準星所指處的座標%nCTRL + SHIFT + INSERT - 向其他玩家共享本人座標%n%nWaila - 顯示準星所指方塊信息%nNUMPAD1（小鍵盤數字1） - 顯示/隱藏Waila HUD%nNUMPAD3 - 顯示準星所指方塊的合成方式%nNUMPAD4 - 顯示準星所指方塊的用途%n%n[note]如果你使用的是非標準鍵盤佈局，使用Java 17-25版本的GTNH§o也許§r能幫助你綁定特殊按鍵。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAIYQ.desc=錯誤：鍵位過多，連104鍵的鍵盤都裝不下了。%n%n整合包中有大量的快捷鍵。為了防止衝突，大部分快捷鍵默認未綁定。只有遊戲初期必備的快捷鍵才會預先綁定好。%n%n下面列出了一些快捷鍵的用處：%n%nBetterQuesting%nGRAVE（“~”）鍵 - 打開任務書%n%nDraconic Evolution%nV - 將手持物品貼到準星所指方塊上%n%nJourneymap%nB - 創建導航點%nCtrl+B - 打開導航點管理界面%nJ - 打開全屏地圖%n= - 放大（對小地圖同樣有效）%n- - 縮小%n%nShare Where I am%nINSERT - 在準星所指處生成一束臨時光束，你和其他玩家都可以看到%nSHIFT + INSERT - 在§o本人§r處生成一束臨時光束，你和其他玩家都可以看到%nCTRL + INSERT - 向其他玩家共享準星所指處的座標%nCTRL + SHIFT + INSERT - 向其他玩家共享本人座標%n%nWaila - 顯示準星所指方塊信息%nNUMPAD1（小鍵盤數字1） - 顯示/隱藏Waila HUD%nNUMPAD3 - 顯示準星所指方塊的合成方式%nNUMPAD4 - 顯示準星所指方塊的用途%n%n[note]如果你使用的是非標準鍵盤佈局，使用Java 17-25版本的GTNH§o也許§r能幫助你綁定特殊按鍵。[/note]
 
 # Quest: Safety First
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAIcQ.name=§c§l安全第一
@@ -15491,3 +15491,8 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAABuQ.name=§c§l基礎時代/石器時代
 betterquesting.quest.AAAAAAAAAAAAAAAAAAABuQ.desc=三袋基礎時代/石器時代戰利品袋 = 一袋蒸汽時代戰利品袋%n%n當你完成蒸汽章節並進入LV時，你將解鎖在組裝機中升級戰利品袋的配方，但現在這個任務可以做到同樣的事！（可重複任務）
 betterquesting.btn.copy_description=複製描述
 betterquesting.tooltip.quest_link.click=點擊跳轉
+betterquesting.quest.49kHO55SRx6-rVYb5HAj0A.name=金剛鑽 4 - 儘量減少作物相關傷害
+betterquesting.quest.49kHO55SRx6-rVYb5HAj0A.desc=想必有些人已經發現了，某些作物可不喜歡被人踩在腳下。如果你膽敢從它們身上走過，它們就會對你造成傷害，甚至讓你中毒。雖然潛行可以避免這種情況，但穿上合適的防護裝備才是更好的解決辦法。%n%n具有防化防護效果的靴子可以防止你在穿過這些危險作物時受到傷害，不過靴子本身仍會損耗少量耐久度。可充電且具有防化防護效果的靴子（例如納米靴），以及具有宇航服防護效果的靴子，則完全不會因穿過作物而損耗耐久度。%n%n你最早能弄到手的防護靴，就是那雙樸實無華的橡膠靴。%n%n[note]皮革靴子（及其變種）也能派上用場，可以減少75%%的所受傷害，不過它們在保護你的同時也會迅速損耗耐久度。[/note]
+betterquesting.quest.89FPlXAUS1iUHJlEg0iK7Q.name=觸發：魔法的根基
+betterquesting.quest.89FPlXAUS1iUHJlEg0iK7Q.desc=沒有描述。
+betterquesting.quest.yNfD7gXVSraw9bWbtfPzIw.name=觸發：跳過暮色傳送門

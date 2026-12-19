@@ -1912,3 +1912,6 @@ bw.bioname.corynebacterium_sludge_marsensis=火星泥棒狀桿菌
 bw.bioname.mutagen=太空誘變菌
 bw.bioname.mutagen_bacteria_a_spatio=太空誘變菌
 tc.research_page.GLYPHSTONE.4=若想在盔甲上施加超過 1 級的附魔，空箱狀的儀式空間無法提供足夠的表面積，因此你需要在其中加入方塊。但不能完全填滿，因為氣體必須能到達各個表面。你可以把氣體想成從主儀式石以方塊為單位流動。每當一格氣體與另一個方塊相接，該接觸面就會計入儀式。
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+dreamcraft.tooltip.deprecated=§c已棄用：將在下一個大版本移除。
+dreamcraft.tooltip.deprecated.mechanical_armor=§c已棄用：將在下一個大版本移除。請參考 GT 機械護甲。

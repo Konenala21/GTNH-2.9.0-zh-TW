@@ -779,8 +779,8 @@ item.itemCoordSelector.tooltip.detailed.line5=選取特定方塊.
 item.itemCoordSelector.tooltip.detailed.line6=可以在遠處選取.
 enderio.itemCoordSelector.chat.newCoords=新座標: %s
 enderio.itemCoordSelector.chat.setCoords=設置座標: %s
-enderio.itemCoordSelector.chat.newDimension=新維度: %s%s
-enderio.itemCoordSelector.chat.setDimension=設置維度: %s%s
+enderio.itemCoordSelector.chat.newDimension=新維度：%s
+enderio.itemCoordSelector.chat.setDimension=設置維度：%s
 
 #Painter
 tile.blockPainter.name=噴塗機
@@ -1022,8 +1022,8 @@ enderio.darksteel.upgrade.jump_three.tooltip.detailed.line2=允許三重跳躍
 
 enderio.darksteel.upgrade.speed_one.name=速度
 enderio.darksteel.upgrade.speed_one.tooltip.detailed.line1=增加移動速度
-enderio.darksteel.upgrade.speed.enabled=Speed Active
-enderio.darksteel.upgrade.speed.disabled=Speed Disabled
+enderio.darksteel.upgrade.speed.enabled=速度已啟用
+enderio.darksteel.upgrade.speed.disabled=速度已禁用
 
 enderio.darksteel.upgrade.speed_two.name=速度 II
 enderio.darksteel.upgrade.speed_two.tooltip.detailed.line1=增加移動速度
@@ -1455,3 +1455,15 @@ enderio.tooltip.meta=Meta:
 enderio.tooltip.uid=UID:
 enderio.tooltip.anvilupgrades=鐵砧升級:
 enderio.waila.config.hiddenfacades=隱形柵欄
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+enderio.gui.mjReader.distance=距離[%s]
+enderio.itemConduitProbe.chat.copied=已複製導管設置
+enderio.itemLiquidConduitCosmicEnder.name=寰宇末影流體導管
+enderio.itemLiquidConduitFluxedEnder.name=通流末影流體導管
+enderio.itemLiquidConduitPrismaticNaquadahEnder.name=海晶硅巖末影流體導管
+enderio.itemLiquidConduitTranscendentEnder.name=超時空末影流體導管
+enderio.itemOCConduit.chat.channel=頻道%s位於%s
+enderio.itemOCConduit.chat.connectedTo=連接到：%s
+enderio.itemOCConduit.chat.noConnections=在%s處沒有連接
+enderio.itemOCConduit.chat.noNetwork=在%s處沒有網絡
+enderio.itemOCConduit.chat.nodeAt=%s位於%s

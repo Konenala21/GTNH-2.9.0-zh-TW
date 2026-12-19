@@ -514,3 +514,5 @@ nei.usage.oc.Manual=打開手冊
 option.oc.address=地址
 option.oc.componentName=組件名
 option.oc.energy=能量
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+tile.oc.transposer.name.tier=%s (%s)

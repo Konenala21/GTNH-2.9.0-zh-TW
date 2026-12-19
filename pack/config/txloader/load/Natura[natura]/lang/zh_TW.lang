@@ -39,13 +39,13 @@ item.berry.dusk.name=黃昏莓
 item.berry.sky.name=天莓
 item.berry.sting.name=刺莓
 
-tile.berrybush.name=Berry Bush
+tile.berrybush.name=漿果灌木叢
 block.rasp.berryBush.name=樹莓灌木
 block.blue.berryBush.name=藍莓灌木
 block.black.berryBush.name=黑莓灌木
 block.geo.berryBush.name=桑葚灌木
 
-tile.berrybush.name=下界漿果灌木
+tile.berrybush.name=漿果灌木叢
 block.bush.berry.blight.name=枯萎莓灌木
 block.bush.berry.dusk.name=黃昏莓灌木
 block.bush.berry.sky.name=天莓灌木
@@ -428,3 +428,5 @@ tooltip.bonebag=催生3x3範圍內作物
 
 tooltip.waila.growth.percentage=生長進度: %d %%
 tooltip.waila.growth.mature=生長進度: 成熟
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+tile.netherBerrybush.name=下界漿果灌木

@@ -401,3 +401,8 @@ forbidden.lexicon.bloodthorn.0=源自一些令人作嘔並且極度 扭曲的血
 
 # Rituals
 ritual.SpiteSanity.name=暫抑扭曲
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+forbidden.research_name.CONSUMPTIONCINCTURE=饕餮腰帶
+forbidden.research_page.CONSUMPTIONCINCTURE.1=最近，你總覺得腰帶有點緊。你試著換了幾條更大的，可它們準是哪裡出了問題，怎麼每條洗過之後都像是縮水了？一天夜裡，你正吃著宵夜，忽然靈光一閃：何不做一條能讓自己放開胃口的腰帶？<BR><BR>戴上饕餮腰帶，你就能一口吞下食物，轉眼喝完飲料和藥水。更妙的是，哪怕你的胃已經抗議道一口也塞不下了，你居然總能騰出地方再吃點。<BR><BR>多吃一小份甜點，能有什麼壞處呢？
+forbidden.research_text.CONSUMPTIONCINCTURE=節食，是弱者才會做的事
+item.consumption_cincture.name=饕餮腰帶

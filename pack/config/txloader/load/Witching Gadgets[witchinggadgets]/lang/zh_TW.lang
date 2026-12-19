@@ -208,7 +208,7 @@ wg.desc.primal=元始校準
 
 wg.desc.infusionStabilizer=可用作注魔祭壇的穩定物
 
-wg.gui.search=Search
+wg.gui.search=搜索
 wg.chat.nodeContents.primal=該節點所含的元始要素：§eAer: %1$s§f，§2Terra: %2$s§f，§cIgnis: %3$s§f，§3Aqua: %4$s§f，§7Ordo: %5$s§f，§8Perditio: %6$s
 wg.chat.infusionWarning.pedestalHeight=位於%1$s， %2$s， %3$s的注魔基座不能高於注魔祭壇
 wg.chat.infusionWarning.pedestalPos=位於%1$s， %2$s， %3$s的基座與矩陣的水平距離不能超過8格
@@ -412,8 +412,8 @@ witchinggadgets_research_page.TRANSALUMINUM.1=你發現了一種方法讓你能�
 #INFERNALBLASTFURNACE
 witchinggadgets_research_name.INFERNALBLASTFURNACE=煉獄高爐
 witchinggadgets_research_text.INFERNALBLASTFURNACE=[WG]火焰躍動……
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=這種熔爐燃燒著熾熱無比的魔法火焰，是神秘使對工程師繁瑣礦石淨化步驟的回應。任何投入其中的金屬團塊都會被熔煉成三塊錠，偶爾還會額外產出少許金屬粒。<BR>與地獄熔爐相同，可通過相同方式提升該裝置的熔煉速度。
-witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=燃燒著熾熱魔法火焰的熔爐，是神秘使對工程師繁瑣礦石提純步驟的回應。任何投入其中的金屬簇都將被熔煉為三塊金屬錠，偶爾還會額外產出些許金屬粒。<BR>此外，若您需要鋼鐵進行其他操作，這件惡魔造物不純的火焰正是獲取鋼鐵的可靠途徑。只需投入鐵錠或鐵塊並靜候即可。<BR>與地獄熔爐同理，可通過相同方式提升此裝置的熔煉速度。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.GT5u=這種熔爐燃燒著熾熱無比的魔法火焰，是神秘使對工程師繁瑣礦石淨化步驟的回應。任何投入其中的金屬團塊都會被熔煉成三塊錠，偶爾還會額外產出少許金屬粒。<BR>與地獄熔爐不同，此裝置需要持續供應火（Ignis）源質來維持火焰燃燒。
+witchinggadgets_research_page.INFERNALBLASTFURNACE.1.External=燃燒著熾熱魔法火焰的熔爐，是神秘使對工程師繁瑣礦石提純步驟的回應。任何投入其中的金屬簇都將被熔煉為三塊金屬錠，偶爾還會額外產出些許金屬粒。<BR>此外，若您需要鋼鐵進行其他操作，這件惡魔造物不純的火焰正是獲取鋼鐵的可靠途徑。只需投入鐵錠或鐵塊並靜候即可。<BR>與地獄熔爐不同，此裝置需要持續供應火（Ignis）源質來維持火焰燃燒。
 witchinggadgets_research_page.INFERNALBLASTFURNACE.2=對於普通的燒製而言，它的火焰溫度實在是太高了，因此請不要將雞肉投入煉獄高爐。<BR>免責聲明：儘管爐子中的岩漿經過了魔法的增強，危險性依然存在。任何不該投入的物品在爐中都會被氣化，包括那些蠢到掉進爐子的神秘使。
 witchinggadgets_research_page.INFERNALBLASTFURNACE.3=§o魔導手冊中對於建造結構的顯示不太準確。該結構頂部的樓梯方塊需要對著中心放置，四角的則與其相適。§r
 

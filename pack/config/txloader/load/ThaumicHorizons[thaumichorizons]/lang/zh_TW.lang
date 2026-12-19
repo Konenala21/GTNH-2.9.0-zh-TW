@@ -547,3 +547,5 @@ tc.research_name.test1=測試
 tc.research_name.alternateGolemBell=傀儡使鈴鐺
 tc.research_text.alternateGolemBell=注意了！
 alternateGolemBell1=在mod衝突的情況下，這個傀儡使鈴鐺可以作為替代。
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+tile.ThaumicHorizons_portal.name=位面傳送門

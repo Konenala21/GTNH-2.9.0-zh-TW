@@ -56,3 +56,7 @@ modularui.config.debug.debug=啟用調試
 modularui.config.debug.debug.tooltip=啟用顯示調試信息
 modularui.config.debug.forceEnableDebugBlock=啟用調試方塊
 modularui.config.debug.forceEnableDebugBlock.tooltip=即使不是開發環境也添加調試方塊
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+modularui.fluid.amount.formatted=§9數量：%s/%s
+modularui.fluid.capacity.formatted=§9容量：%s
+modularui.fluid.phantom.amount.formatted=§9數量：%s

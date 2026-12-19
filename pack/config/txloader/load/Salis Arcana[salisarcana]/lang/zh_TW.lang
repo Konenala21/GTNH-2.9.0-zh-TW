@@ -176,7 +176,7 @@ salisarcana:duplicate_research.success=研究筆記副本已添加到庫存
 
 # Keybinds - these lang keys cannot contain colons, or Minecraft won't parse them correctly when loading.
 salisarcana.keybind_category=Salis Arcana
-salisarcana.keybind.quick_stash_focus=Quick-Stash Focus
+salisarcana.keybind.quick_stash_focus=快速收納核心
 
 tile.blockPortalNothing.name=傳送門：無
 
@@ -287,3 +287,14 @@ salisarcana:wand_rod.special.tbvoid=§5每 2.5 秒為一個未達上限的隨機
 tc.key.change_wand_focus=更換法杖核心
 tc.key.hover_harness=激活韁繩懸浮
 tc.key.wand_toggle=法杖雜項切換
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+salisarcana:infusion.preview.enchantment=需要 §a%s §e等級
+salisarcana:infusion.preview.invalid=§c無效的位置
+salisarcana:infusion.preview.missingessentia=§c源質不足
+salisarcana:infusion.preview.norecipe=§c找不到有效的配方。
+salisarcana:infusion.preview.unformed=§6使用法杖右鍵以啟用
+salisarcana:infusion.preview.valid=§6使用法杖右鍵以開始
+tc.research_name.salisarcana:INFUSION_PREVIEW=三思而後注魔
+tc.research_page.salisarcana:INFUSION_PREVIEW.0=厭倦了開始注魔後才發現中途缺了幾滴 §5Praecantatio§0，或是基座排列不穩定到足以撕裂儀式嗎？在經歷了太多次……意外之後，你學會了請揭示護目鏡事先替你算好。<BR>戴著護目鏡看向已準備好的注魔祭壇時，你現在會看到配方的產物、它將消耗的源質（你實際持有的要素旁會有勾選標記），以及預測的合成不穩定度。這一切都在你舉起法杖開始之前。
+tc.research_page.salisarcana:INFUSION_PREVIEW.1=當然，如果注魔在這一切之後仍然壯觀地崩潰……嗯，祭壇是不會出錯的。
+tc.research_text.salisarcana:INFUSION_PREVIEW=預覽你的注魔

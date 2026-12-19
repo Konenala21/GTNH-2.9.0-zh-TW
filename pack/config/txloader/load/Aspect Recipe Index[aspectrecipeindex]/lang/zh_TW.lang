@@ -26,3 +26,5 @@ aspectrecipeindex.aspect.undiscovered=%s（未發現）
 
 tc.research_name.CAP_iron=基礎神秘學
 tc.research_name.ROD_wood=基礎神秘學
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+aspectrecipeindex.infusion.aspect_cost_range=消耗範圍：%d-%d

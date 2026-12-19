@@ -750,3 +750,7 @@ tb.rec.bracelet.primal.page.0=使用始源杖芯的知識你製作出了一個�
 #Chat notifications
 tb.txt.linkStarted=連接開始
 tb.txt.linkEstablished=連接已建立
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+tile.spikeiron_bloody.name=染血鐵尖刺
+tile.spikethaumic_bloody.name=染血神秘尖刺
+tile.spikevoid_bloody.name=染血虛空尖刺

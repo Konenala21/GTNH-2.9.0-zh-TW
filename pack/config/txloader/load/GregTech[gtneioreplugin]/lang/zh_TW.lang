@@ -116,3 +116,5 @@ gtnop.ore.custom.name=自定義
 
 # items
 itemGroup.gtneioreplugin=GT NEI 礦物插件
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+gtnop.gui.nei.tier.value=T%s

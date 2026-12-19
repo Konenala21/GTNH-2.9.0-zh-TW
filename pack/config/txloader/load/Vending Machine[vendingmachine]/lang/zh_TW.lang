@@ -141,7 +141,7 @@ vendingmachine.config.gui.show_coins.tooltip=顯示自動售貨機內的硬幣�
 vendingmachine.config.gui.wallet_mode=錢包模式
 vendingmachine.config.gui.wallet_mode.tooltip=默認錢包模式\n區分大小寫
 
-vendingmachine.config.team.allow_in_teams=使用團隊錢包
+vendingmachine.config.team.allow_in_teams=允許單人團隊使用團隊錢包
 vendingmachine.config.team.allow_in_teams.tooltip=允許在單人團隊中使用團隊錢包
 vendingmachine.config.team.cooldown_increase=交易冷卻限制
 vendingmachine.config.team.cooldown_increase.tooltip=團隊中的每位玩家使冷卻交易限制增加 1\n數值為 -1 則不設上限
@@ -157,3 +157,5 @@ vendingmachine.config.dev.folder=數據庫交易文件夾
 vendingmachine.config.dev.folder.tooltip=交易數據庫文件所在的文件夾
 vendingmachine.config.dev.database=數據庫強制重寫
 vendingmachine.config.dev.database.tooltip=在加載時強制重寫數據庫，用於添加/移除交易或更改格式
+# GTNH 2.9.3 additions (added after 2.9.0 pack)
+vendingmachine.nei.title=自動售貨機
